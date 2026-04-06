@@ -1,0 +1,125 @@
+.Header-container {
+    margin: 0;
+    padding: 0;
+    position: sticky;   /* 스크롤 상단 고정 */
+    top: 0;
+    z-index: 100;
+    background-color: #fff;
+}
+
+/* PPL 광고 */
+.PPL-bar {
+    padding: 15px 0 15px 0;
+    display: flex;
+    justify-content: center;
+    background-color: #1f212e;
+}
+
+.PPL-bar a {
+    text-decoration: none;
+}
+
+.PPL-bar a > p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+}
+
+.PPL-bar > p > span {
+    font-weight: 400;
+    color: #333;
+}
+
+/* 헤더 본체 */
+.Header-fit {
+    margin: 0 auto;
+    padding: 16px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+
+/* 검색 */
+.Header-center {
+    flex: 1; /* 남은 공간 채우기 */
+    max-width: 300px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #3E29FF;
+    border-radius: 24px;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.Header-center input {
+    flex: 1;
+    padding: 9px 16px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #222;
+}
+
+.Header-center input::placeholder {
+    color: #aaa;
+}
+
+.search-btn {
+    padding: 8px 14px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.search-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+
+/* 아이콘 */
+.Header-right {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.Header-right a {
+    display: flex;
+    align-items: center;
+}
+
+.Header-right img {
+    width: 25px;
+    height: 25px;
+}
+
+/* 장바구니 링크 — badge 위치 기준 */
+.cart-link {
+    display: flex;
+    align-items: center;
+}
+
+/* 장바구니 숫자 배지 */
+.cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #3E29FF;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
